@@ -14,4 +14,4 @@
 **Как запустить:**
 1. Скачайте `games.csv` с Kaggle и положите рядом с ноутбуком.
 2. Установите зависимости: `pip install numpy pandas matplotlib seaborn scikit-learn imbalanced-learn`
-3. Откройте `lab3_steam.ipynb` и выполните все ячейки.
+3. Откройте `lab3_clean.ipynb` и выполните все ячейки.
